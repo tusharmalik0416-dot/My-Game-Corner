@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Game Corner</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap');
+  html { scroll-behavior: smooth; }
+  body { font-family: Nunito, Verdana, sans-serif; background: linear-gradient(160deg, #e8e4ff, #ffe6f0, #e2f6ff); color: #3d3760; margin: 0; line-height: 1.6; }
+  h1, h2 { font-family: Fredoka, Verdana, sans-serif; }
+  header { text-align: center; padding: 45px 20px 20px; }
+  header h1 { font-size: 40px; margin: 0; }
+  nav { text-align: center; padding: 10px; }
+  nav a { display: inline-block; margin: 5px; padding: 6px 16px; background: white; color: #3d3760; border-radius: 20px; text-decoration: none; }
+  nav a:hover { background: #3d3760; color: white; }
+  main { max-width: 800px; margin: auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+  .game { display: flex; flex-direction: column; background: rgba(255,255,255,0.8); border-radius: 22px; padding: 22px; box-shadow: 0 8px 20px rgba(90,70,160,0.15); transition: transform 0.2s; }
+  .game:hover { transform: translateY(-5px); }
+  .game h2 { margin: 0; }
+  #g2048 { border-top: 8px solid #ffc979; }
+  #chess { border-top: 8px solid #b7a6f5; }
+  #sudoku { border-top: 8px solid #8fd3c1; }
+  #tetris { border-top: 8px solid #ff9fb8; }
+  #skribbl { border-top: 8px solid #8ec5ff; }
+  #slither { border-top: 8px solid #b5df7f; }
+  .button { margin-top: auto; text-align: center; background: #6c5ce7; color: white; padding: 10px; border-radius: 25px; text-decoration: none; font-weight: bold; }
+  .button:hover { background: #3d3760; }
+  footer { text-align: center; padding: 25px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 My Game Corner 🎮</h1>
+  <p>Free online games in one place. No downloading!</p>
+</header>
+
+<nav>
+  <a href="#g2048">2048</a>
+  <a href="#chess">Chess</a>
+  <a href="#sudoku">Sudoku</a>
+  <a href="#tetris">Tetris</a>
+  <a href="#skribbl">Skribbl</a>
+  <a href="#slither">Slither</a>
+</nav>
+
+<main>
+
+  <div class="game" id="g2048">
+    <h2>🔢 2048</h2>
+    <p>A number puzzle where you join tiles to reach 2048.</p>
+    <p><b>How to play:</b> Use the arrow keys or swipe to slide the tiles. Two tiles with the same number join into one.</p>
+    <a class="button" href="https://play2048.co/" target="_blank">Play 2048</a>
+  </div>
+
+  <div class="game" id="chess">
+    <h2>♟️ Chess (Lichess)</h2>
+    <p>The classic strategy game. You can play a friend or the computer.</p>
+    <p><b>How to play:</b> Move your pieces to trap the other player's king. This is called checkmate.</p>
+    <a class="button" href="https://lichess.org/" target="_blank">Play Chess</a>
+  </div>
+
+  <div class="game" id="sudoku">
+    <h2>✏️ Sudoku</h2>
+    <p>A logic puzzle that is good for your brain.</p>
+    <p><b>How to play:</b> Fill the grid so every row, column and 3×3 box has the numbers 1 to 9 only once.</p>
+    <a class="button" href="https://sudoku.com/" target="_blank">Play Sudoku</a>
+  </div>
+
+  <div class="game" id="tetris">
+    <h2>🧱 Tetris</h2>
+    <p>Fit the falling blocks together before the screen fills up.</p>
+    <p><b>How to play:</b> Move and rotate blocks with the arrow keys. A full line disappears and gives you points.</p>
+    <a class="button" href="https://tetris.com/play-tetris" target="_blank">Play Tetris</a>
+  </div>
+
+  <div class="game" id="skribbl">
+    <h2>🎨 Skribbl.io</h2>
+    <p>A drawing and guessing game, fun with friends.</p>
+    <p><b>How to play:</b> One player draws a word and others type their guesses. Faster guesses get more points.</p>
+    <a class="button" href="https://skribbl.io/" target="_blank">Play Skribbl</a>
+  </div>
+
+  <div class="game" id="slither">
+    <h2>🐍 Slither.io</h2>
+    <p>An online snake game with players from around the world.</p>
+    <p><b>How to play:</b> Steer with your mouse and eat dots to grow. If your head hits another snake, you lose.</p>
+    <a class="button" href="http://slither.io/" target="_blank">Play Slither</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>College project made using HTML and CSS. All games belong to their owners.</p>
+</footer>
+
+</body>
+</html>
